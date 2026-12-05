@@ -1,0 +1,20 @@
+{
+  "name": "music_assistant_client",
+  "package": "music_assistant_client",
+  "version": "1.0.0",
+  "title": "مكتبة music_assistant_client — مكتبة music_assistant_client للغة APL للغة APL",
+  "description": "مكتبة music_assistant_client للغة APL. كلمات عربية للغة APL تلف حزمة music_assistant_client.",
+  "entry": "music_assistant_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "music_assistant_client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "music_assistant_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-music_assistant_client"
+}
