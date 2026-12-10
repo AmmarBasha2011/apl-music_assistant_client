@@ -3,7 +3,7 @@
  "package": "music_assistant_client",
  "version": "1.0.0",
  "title": "مكتبة music_assistant_client للغة APL",
- "description": "مكتبة music_assistant_client للغة APL. كلمات عربية للغة APL تلف حزمة music_assistant_client.",
+ "description": "إدارة مشغّلات الصوت في Music Assistant بأسماء عربية: إعدادات المزوّدين والمشغّلات.",
  "entry": "music_assistant_client_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
