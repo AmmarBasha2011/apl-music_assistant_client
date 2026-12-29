@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة music_assistant_client للغة APL
 
 مكتبة music_assistant_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `music_assistant_client`.
